@@ -1,4 +1,4 @@
-# 阅读与沉淀 · Personal Reading Archive
+# CCYJIE的笔记本 · AI 产品 创业 未来 教育
 
 基于 GitHub Pages 托管的极简静态个人博客，用于收录、翻译与沉淀中外文精选文章。
 
